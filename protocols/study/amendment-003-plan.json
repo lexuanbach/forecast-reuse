@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-13T08:23:56.367300+00:00",
+  "original_freeze_sha256": "d08f604fd28e94cbcfee9b9d0256f7380a10d5ac849ad416272c8c68cf272dfa",
+  "files": {
+    "protocols/fgcs_revision/amendment-003.md": "515d2202842ed386cddbcf3ca46cddd79cdfd5eb8275c05d1bd8d5467233ca0f",
+    "src/fgcs_revision_openloop.py": "33dd9c4ae4455992c8d8b22436a8045bfe5555590122c8369e8b2246e81beab5",
+    "src/fgcs_revision_serving.py": "39d5983068fa6aac57a1539cd70beb79bf0207d92ae4c7a7b8ed48a9f9f45da9",
+    "results/fgcs_revision/openloop-removal-verification.json": "db15ee513f65422f00a55b227c321c9c5fe4bbd201802678a122893c1fe6ea3c"
+  }
+}

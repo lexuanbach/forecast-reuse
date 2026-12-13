@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-13T06:03:33.089689+00:00",
+  "original_freeze_sha256": "d08f604fd28e94cbcfee9b9d0256f7380a10d5ac849ad416272c8c68cf272dfa",
+  "files": {
+    "protocols/fgcs_revision/amendment-002.md": "60cc67428ea15c38bd133d7f834722b372e25a1f6356cc90add67489f3969a97",
+    "src/fgcs_revision_static_correction.py": "f8e145e5a544e8bb685e609ef950c9dae5a12905317368994b365a040f9c1e6c"
+  }
+}

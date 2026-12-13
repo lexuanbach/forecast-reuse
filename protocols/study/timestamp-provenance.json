@@ -1,0 +1,43 @@
+{
+  "scope": "RFC3161 signatures bind the original experiment-document digests and reported times. Portable package metadata was normalized and is identified by checksums.json, not these original digests. This is not study registration.",
+  "records": [
+    {
+      "name": "freeze",
+      "original_document_sha256": "d08f604fd28e94cbcfee9b9d0256f7380a10d5ac849ad416272c8c68cf272dfa",
+      "timestamp": "Dec 13 05:25:09 2026 GMT",
+      "response": "freeze.tsr",
+      "verified": true
+    },
+    {
+      "name": "amendment-001",
+      "original_document_sha256": "05509f97a6aefbba6b876807847c606f3f6d905bf66e0215577bd7b6a5186aa3",
+      "timestamp": "Dec 13 05:43:45 2026 GMT",
+      "response": "amendment-001.tsr",
+      "verified": true
+    },
+    {
+      "name": "amendment-002-plan",
+      "original_document_sha256": "a627a6a14f73d893bb10995b76f7dbae6c307a957736431865bfb6c683d99a57",
+      "timestamp": "Dec 13 06:03:33 2026 GMT",
+      "response": "amendment-002-plan.tsr",
+      "verified": true
+    },
+    {
+      "name": "amendment-002-final",
+      "original_document_sha256": "b94efa41e5d5d3a49338c52d0b7bd2b1bbf3e63c9f2b2ac511fb77250d521b91",
+      "timestamp": "Dec 13 06:35:36 2026 GMT",
+      "response": "amendment-002-final.tsr",
+      "verified": true
+    },
+    {
+      "name": "amendment-003-plan",
+      "original_document_sha256": "d334e0ec0b83614f263175fc88210bc7973b0b6c66ba692d5aebe252580e7c8a",
+      "timestamp": "Dec 13 08:23:57 2026 GMT",
+      "response": "amendment-003-plan.tsr",
+      "verified": true
+    }
+  ],
+  "trust_anchor": "root.pem",
+  "untrusted_chain": "chain.pem",
+  "verify": "openssl ts -verify -digest ORIGINAL_DOCUMENT_SHA256 -in RESPONSE.tsr -CAfile root.pem -untrusted chain.pem"
+}

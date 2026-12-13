@@ -1,0 +1,20 @@
+{
+  "utc": "2026-12-13T05:43:45.227698+00:00",
+  "original_freeze_sha256": "d08f604fd28e94cbcfee9b9d0256f7380a10d5ac849ad416272c8c68cf272dfa",
+  "reason": "Shift onset mistakenly used full segment length beyond the declared evaluation window; corrected before new-control outcomes.",
+  "old_sha256": {
+    "src/fgcs_revision_data.py": "a642b30f9af742225b9c7fd4801c9e9925ec326757f52f23e5b15bc5e22c2a76",
+    "src/fgcs_revision_evaluate.py": "0fbd5d230aa02531349ce3e7f176e1a551d4b00c089be3f04c32a2c72dcabf83"
+  },
+  "new_sha256": {
+    "src/fgcs_revision_data.py": "a8e4eb5ce85dd77286a043ef431950aa80f42634779410d1ada19f9df0656d2f",
+    "src/fgcs_revision_evaluate.py": "810f1421ff475c7d1c9b2c0a0128d7eea1249975a4ac0af8de7b12b6eba3cd50"
+  },
+  "addenda": {
+    "protocols/fgcs_revision/amendment-001.md": "0bc23a97a0b71bb8eb22ea94f489f4cd44d5a294b01cdb144eb53d60d844a887",
+    "protocols/fgcs_revision/measurement-addendum.md": "8f285d60878affae49ceb7eda7e732f2b242b09ed0bc624a736402e15af03fe2",
+    "src/fgcs_revision_new_timing.py": "f6822bc8a9874ea08347dc82776d3bdb2c37c00522e83c3a6bfe184d573d9482"
+  },
+  "clean_transfer_cases_complete": 24,
+  "new_controls_evaluated": 0
+}

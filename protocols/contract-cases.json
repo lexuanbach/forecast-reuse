@@ -1,0 +1,40 @@
+{
+  "purpose": "Deterministic contract checks for bounded synchronous forecast reuse",
+  "strides": [
+    1,
+    2,
+    4
+  ],
+  "horizons": [
+    24,
+    96
+  ],
+  "tails": [
+    "hold",
+    "seasonal",
+    "anchored"
+  ],
+  "caps": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "audit_rates": [
+    0,
+    0.05,
+    1
+  ],
+  "thresholds": [
+    0.01,
+    null
+  ],
+  "null_threshold": "infinite",
+  "seed": [
+    94109,
+    "stride",
+    "horizon"
+  ],
+  "cases": 540
+}

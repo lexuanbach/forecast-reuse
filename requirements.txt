@@ -1,0 +1,7 @@
+# Reported execution: Python 3.12.15, macOS, one CPU thread.
+numpy==2.5.5
+pandas==3.1.2
+torch==2.15.0
+scipy==1.18.1
+chronos-forecasting==3.0.0
+matplotlib==3.11.2
